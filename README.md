@@ -24,9 +24,9 @@ A few things I've shipped at work: replaced Nexpose with Qualys VMDR and grew as
 > Aggregates findings from CNAPP, GHAS, Polaris, and Sonatype IQ into a normalized model, with natural-language security queries grounded in real data (no autonomous actions). The ASPM pattern, built for AWS.
 > `Python` · `FastAPI` · `PostgreSQL` · `MongoDB` · `AWS (ECS/RDS)` · `LLM`
 
-**[appsec-contextual-triage](https://github.com/hel-isa/appsec-contextual-triage)** — AI-assisted vulnerability triage
-> Prioritizes findings using CISA KEV and EPSS context so teams fix what's actually exploitable first — turning a noisy backlog into a ranked, defensible queue.
-> `Python` · `LLM` · `KEV / EPSS` · `GitHub Actions`
+**[appsec-contextual-triage](https://github.com/hel-isa/appsec-contextual-triage)** — Privacy-first AppSec triage (PoC)
+> Two-phase CI/CD triage gate: a deterministic check decides whether a flagged vulnerable sink is actually used, then a local LLM (Ollama) adds an explainable audit note — failing closed if the model is unavailable, so the AI never becomes the security control. Built for regulated environments where source code must stay local.
+> `Python` · `Ollama / local LLM` · `GitHub Actions` · `fail-secure design`
 
 **[security-gate](https://github.com/hel-isa/security-gate)** — Reusable DevSecOps security gate
 > Drop-in GitHub Actions workflows for SAST, SCA, SBOM, and secret scanning, with a results dashboard and multi-team rollout docs. Security teams actually adopt it.
