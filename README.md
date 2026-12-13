@@ -39,7 +39,7 @@ A few things I've shipped at work: replaced Nexpose with Qualys VMDR and grew as
 
 ### Certifications
 
-SC-900 (Microsoft Security, Compliance & Identity) · AWS Certified Cloud Practitioner  · Generative AI Certificate — *in progress* (uOttawa)
+SC-900 (Microsoft Security, Compliance & Identity) · Generative AI Certificate — *in progress* (uOttawa)
 
 ---
 
