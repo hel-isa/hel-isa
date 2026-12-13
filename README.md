@@ -1,6 +1,6 @@
 # Hi, I'm Heloisa 👋
 
-**Application Security Engineer · DevSecOps · Cloud Security**
+**AppSec Lead · DevSecOps · Cloud Security**
 
 I build and scale security programs that developers actually adopt — turning vulnerability management, SAST/SCA/DAST, and cloud posture into repeatable systems, and increasingly augmenting them with LLMs. 15+ years in software, the last 5 focused on AppSec and DevSecOps across government, finance, and insurance.
 
